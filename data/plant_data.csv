@@ -1,0 +1,7 @@
+Species,Site,Temperature,Rainfall,Height,Leaf_area,Biomass
+Quercus,Site_A,22.5,650,145,320,88.4
+Pinus,Site_A,21.0,610,190,280,112.0
+Quercus,Site_B,24.2,520,130,295,76.5
+Olea,Site_B,25.0,480,115,240,64.2
+Pinus,Site_C,19.5,730,210,350,129.8
+Olea,Site_C,23.1,590,125,260,71.0
